@@ -35,7 +35,6 @@ Currently building **[NanoVib](https://github.com/saurabhritu/nanovib)** — an 
 | **[radar_wifi_csi](https://github.com/saurabhritu/radar_wifi_csi)** | Privacy-first presence and motion sensing from ESP32-S3 Wi-Fi CSI — no cameras, no PIR. |
 | **[sensor_telemetry](https://github.com/saurabhritu/sensor_telemetry)** | BME280 + MAX17048 environmental and battery telemetry on ESP-IDF v6.0. |
 | **[rpi_pico_freertos](https://github.com/saurabhritu/rpi_pico_freertos)** | Drop-in FreeRTOS starter template for RP2040. |
-| **[eVote](https://github.com/saurabhritu/eVote)** | Presence-aware IoT voting app — ESP32-S3 BLE beacon, FastAPI backend, Flutter client. |
 
 [All repositories →](https://github.com/saurabhritu?tab=repositories)
 
