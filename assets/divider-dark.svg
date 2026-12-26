@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-label="Decorative divider">
+  <line x1="0" y1="14" x2="530" y2="14" stroke="#33424C" stroke-width="1.2"/>
+  <line x1="670" y1="14" x2="1200" y2="14" stroke="#33424C" stroke-width="1.2"/>
+  <circle cx="552" cy="14" r="1.9" fill="#E4B25A"/>
+  <circle cx="648" cy="14" r="1.9" fill="#E4B25A"/>
+  <path d="M 573 14 l 9 -8 l 9 8 l -9 8 Z" fill="none" stroke="#E07A59" stroke-width="1.4"/>
+  <path d="M 618 14 l -9 -8 l -9 8 l 9 8 Z" fill="none" stroke="#E07A59" stroke-width="1.4"/>
+  <path d="M 600 3 L 609 14 L 600 25 L 591 14 Z" fill="none" stroke="#E07A59" stroke-width="1.7"/>
+  <path d="M 600 9.5 L 604.5 14 L 600 18.5 L 595.5 14 Z" fill="#E4B25A"/>
+</svg>
