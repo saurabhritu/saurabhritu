@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" width="1600" height="500" role="img" aria-labelledby="title desc">
   <title id="title">Saurabh Ritu — Embedded systems, edge AI, and connected hardware</title>
-  <desc id="desc">A Nordic-minimal banner with an Indian block-print and lotus motif: Namaste, I am Saurabh Ritu. I turn hardware headaches into firmware that talks and acts. Based in Delhi, India.</desc>
+  <desc id="desc">A Nordic-minimal banner with an Indian block-print and lotus motif: Namaste, I am Saurabh Ritu. I turn hardware headaches into firmware that talks and acts. Based in India.</desc>
   <defs>
     <pattern id="border" width="48" height="24" patternUnits="userSpaceOnUse">
       <rect width="48" height="24" fill="#1F3042"/>
@@ -35,7 +35,7 @@
 
   <!-- statement and footer line -->
   <text x="88" y="368" font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" font-size="28" fill="#18232D">I turn hardware headaches into firmware that talks — and acts.</text>
-  <text x="88" y="417" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="500" fill="#65747B" letter-spacing="1.9">DELHI, INDIA  ·  OPEN TO TALKS, WORKSHOPS &amp; COLLABORATION</text>
+  <text x="88" y="417" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="500" fill="#65747B" letter-spacing="1.9">INDIA  ·  IST (UTC+5:30)  ·  OPEN TO TALKS, WORKSHOPS &amp; COLLABORATION</text>
 
   <!-- textile plate: Nordic geometry + Indian lotus / kolam rhythm -->
   <g>

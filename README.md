@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saurabhritu/saurabhritu/main/assets/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/saurabhritu/saurabhritu/main/assets/banner-light.svg" alt="Saurabh Ritu — Embedded systems, edge AI, and connected hardware. Namaste, I'm Saurabh. I turn hardware headaches into firmware that talks and acts. Based in Delhi, India." width="100%">
+  <img src="https://raw.githubusercontent.com/saurabhritu/saurabhritu/main/assets/banner-light.svg" alt="Saurabh Ritu — Embedded systems, edge AI, and connected hardware. Namaste, I'm Saurabh. I turn hardware headaches into firmware that talks and acts. Based in India." width="100%">
 </picture>
 
 ### Namaste — I'm Saurabh.
@@ -82,5 +82,5 @@ I've led hands-on IoT bootcamps across Delhi and Punjab for 200+ students, and m
 </picture>
 
 <p align="center">
-  <sub>Delhi, India · <a href="mailto:firstrankforall@gmail.com">firstrankforall@gmail.com</a> · <a href="https://linkedin.com/in/saurabh-ritu">LinkedIn</a> · <a href="https://github.com/saurabhritu">GitHub</a> · <a href="https://stacksr.com">stacksr.com</a></sub>
+  <sub>India · <a href="mailto:firstrankforall@gmail.com">firstrankforall@gmail.com</a> · <a href="https://linkedin.com/in/saurabh-ritu">LinkedIn</a> · <a href="https://github.com/saurabhritu">GitHub</a> · <a href="https://stacksr.com">stacksr.com</a></sub>
 </p>
