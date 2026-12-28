@@ -30,7 +30,7 @@ Currently building **[NanoVib](https://github.com/saurabhritu/nanovib)** — an 
     <td width="56%" valign="top">
       <h3>Vaka — Wi-Fi CSI Radar</h3>
       <p>Privacy-first human activity sensing from ESP32-S3 Wi-Fi Channel State Information: on-device four-state detection for presence, micro-motion and walking, guided room setup, BLE/MQTT/WebSocket links, and a Flutter companion app.</p>
-      <p><a href="https://github.com/saurabhritu/radar_wifi_csi"><strong>Repository</strong></a></p>
+      <p><a href="https://github.com/saurabhritu/radar_wifi_csi"><strong>Repository</strong></a> · <a href="https://github.com/saurabhritu/radar_wifi_csi/wiki">Wiki</a></p>
     </td>
     <td width="44%" valign="top">
       <a href="https://github.com/saurabhritu/radar_wifi_csi"><img src="https://raw.githubusercontent.com/saurabhritu/radar_wifi_csi/main/docs/social-preview.png" alt="Vaka preview: ESP32-S3 Wi-Fi CSI human activity radar with presence, micro-motion and motion states" width="100%"></a>
