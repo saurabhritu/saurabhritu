@@ -26,13 +26,22 @@ Currently building **[NanoVib](https://github.com/saurabhritu/nanovib)** — an 
       <a href="https://github.com/saurabhritu/nanovib"><img src="https://raw.githubusercontent.com/saurabhritu/nanovib/main/docs/media/social-preview.jpg" alt="NanoVib preview: nRF52840 edge node, Flutter companion app, and BLE Mesh fleet" width="100%"></a>
     </td>
   </tr>
+  <tr>
+    <td width="56%" valign="top">
+      <h3>Vaka — Wi-Fi CSI Radar</h3>
+      <p>Privacy-first human activity sensing from ESP32-S3 Wi-Fi Channel State Information: on-device four-state detection for presence, micro-motion and walking, guided room setup, BLE/MQTT/WebSocket links, and a Flutter companion app.</p>
+      <p><a href="https://github.com/saurabhritu/radar_wifi_csi"><strong>Repository</strong></a></p>
+    </td>
+    <td width="44%" valign="top">
+      <a href="https://github.com/saurabhritu/radar_wifi_csi"><img src="https://raw.githubusercontent.com/saurabhritu/radar_wifi_csi/main/docs/social-preview.png" alt="Vaka preview: ESP32-S3 Wi-Fi CSI human activity radar with presence, micro-motion and motion states" width="100%"></a>
+    </td>
+  </tr>
 </table>
 
 ### More from the bench
 
 | Project | What it does |
 |:--|:--|
-| **[radar_wifi_csi](https://github.com/saurabhritu/radar_wifi_csi)** | Privacy-first presence and motion sensing from ESP32-S3 Wi-Fi CSI — no cameras, no PIR. |
 | **[sensor_telemetry](https://github.com/saurabhritu/sensor_telemetry)** | BME280 + MAX17048 environmental and battery telemetry on ESP-IDF v6.0. |
 | **[rpi_pico_freertos](https://github.com/saurabhritu/rpi_pico_freertos)** | Drop-in FreeRTOS starter template for RP2040. |
 
